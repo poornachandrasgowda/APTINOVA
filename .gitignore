@@ -1,0 +1,6 @@
+__pycache__/ 
+*.pyc 
+.env 
+venv/ 
+adapter_hybrid/ 
+.DS_Store 

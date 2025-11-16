@@ -1,0 +1,9 @@
+streamlit 
+torch 
+transformers 
+peft 
+easyocr 
+Pillow 
+numpy 
+google-generativeai 
+python-dotenv 
